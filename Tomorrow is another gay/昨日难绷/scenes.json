@@ -1,0 +1,29 @@
+{
+  "version": 2,
+  "scenes": [
+    {
+      "id": "bcc5564f-a6f6-45e2-be30-f45dff07f0e8",
+      "name": "main menu",
+      "layers": [
+        {
+          "id": "3c6c7785-0b9e-40ed-98f0-4e0f01598dee",
+          "name": "main_menu",
+          "assetPath": "backgrounds/main_menu.png",
+          "distance": 1
+        }
+      ]
+    },
+    {
+      "id": "b3a69e42-6695-4ce1-878e-a4a72c728579",
+      "name": "black",
+      "layers": [
+        {
+          "id": "b8ecb947-3427-4eaa-bddf-17f2e4a6eb3e",
+          "name": "black",
+          "assetPath": "backgrounds/black.PNG",
+          "distance": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "buildId": "ec0851ef-9f73-44c3-92f1-488ea0ba3cbf",
+    "startedAt": 1786540103061,
+    "durationMs": 1948,
+    "target": "desktop",
+    "ok": true,
+    "artifacts": [
+      {
+        "target": "electron",
+        "path": "F:\\Github\\Tomorrow is another gay\\Tomorrow is another gay\\昨日难绷\\.studio\\playtest\\dist\\desktop",
+        "sizeBytes": 383957863
+      }
+    ]
+  },
+  {
+    "buildId": "32911913-895d-4d4e-b269-d71e2bf4a1e5",
+    "startedAt": 1786539798622,
+    "durationMs": 3110,
+    "target": "desktop",
+    "ok": true,
+    "artifacts": [
+      {
+        "target": "electron",
+        "path": "F:\\Github\\Tomorrow is another gay\\Tomorrow is another gay\\昨日难绷\\.studio\\playtest\\dist\\desktop",
+        "sizeBytes": 386318975
+      }
+    ]
+  }
+]

@@ -1,0 +1,14 @@
+{
+    // 使用 IntelliSense 了解相关属性。 
+    // 悬停以查看现有属性的描述。
+    // 欲了解更多信息，请访问: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "node-terminal",
+            "request": "launch",
+            "name": "Ren'Py: Launch",
+            "command": "\"D:\\Users\\Administrator\\Downloads\\Renpy\\renpy-8.5.3-sdk\\lib\\py3-windows-x86_64\\pythonw.exe\" \"D:\\Users\\Administrator\\Downloads\\Renpy\\renpy-8.5.3-sdk\\renpy.py\" \"F:\\GitHub\\Tomorrow is another gay\\renpy\\Tomorrow is another gay\" --json-dump \"F:\\GitHub\\Tomorrow is another gay\\renpy\\Tomorrow is another gay\\game\\saves\\navigation.json\" --errors-in-editor"
+        },
+    ]
+}

@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "avg.official.fragment-loop",
+  "version": "1.0.0",
+  "origin": "market",
+  "sourceId": "fs-v1:597b9a759e59f18248cef4e178029c008ba9af9ec713b253d387466d1caab840",
+  "syncedAt": "2026-08-12T13:01:01.391Z",
+  "sourceFingerprint": "stat-v1:5420ddd0145dcb3fbd2bf4eecdce02c2102add4d8d9fff7d95c998898a244810"
+}

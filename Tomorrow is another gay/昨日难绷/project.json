@@ -1,0 +1,105 @@
+{
+  "id": "824b37c1-7401-41e2-850c-79dfabad3b2d",
+  "name": "昨日难绷",
+  "version": "1.0.0",
+  "engineVersion": "1.0.0",
+  "resolution": {
+    "width": 1920,
+    "height": 1080
+  },
+  "graphicsRendering": {
+    "mode": "auto",
+    "fixedScale": 1,
+    "autoMaxScale": 2,
+    "antialias": true,
+    "imageSampling": "auto",
+    "frameRate": 60,
+    "effectQuality": "high"
+  },
+  "backgroundColor": "#000000",
+  "window": {
+    "lockAspectRatio": false,
+    "allowMaximize": true,
+    "allowFullscreen": true,
+    "launchMode": "windowed"
+  },
+  "cursor": {
+    "mode": "system",
+    "image": "",
+    "imagePixelRatio": 1,
+    "imageSize": {
+      "width": 24,
+      "height": 24
+    },
+    "hotspot": {
+      "x": 0,
+      "y": 0
+    },
+    "fallback": "default",
+    "css": "",
+    "cssImagePixelRatio": 1,
+    "cssImageSize": {
+      "width": 24,
+      "height": 24
+    }
+  },
+  "chapterOrder": [
+    "开始",
+    "credit",
+    "第1章"
+  ],
+  "chapterFolders": [],
+  "chapterTreeOrder": [
+    {
+      "type": "chapter",
+      "id": "d38976e1-7d4f-4fc2-a5b6-f63d3cdea291"
+    },
+    {
+      "type": "chapter",
+      "id": "ch-1786543019332-3"
+    },
+    {
+      "type": "chapter",
+      "id": "ch-1786467594908-2"
+    }
+  ],
+  "extensionStorageVersion": 1,
+  "extensions": {
+    "avg.internal.default-shell": {
+      "enabled": true
+    },
+    "avg.official.fragment-loop": {
+      "enabled": true,
+      "bundle": {
+        "version": "1.0.0"
+      }
+    },
+    "avg.official.speaker-name-color": {
+      "enabled": true,
+      "bundle": {
+        "version": "1.1.0"
+      }
+    },
+    "ink.zenly.ext-27b96b": {
+      "enabled": true,
+      "bundle": {
+        "version": "1.0.5"
+      }
+    }
+  },
+  "extensionSettings": {
+    "ink.zenly.ext-27b96b": {
+      "editor.scenesLibraryJson": "{\"version\":1,\"scenes\":[{\"id\":\"scene_g2yf3s1m\",\"name\":\"main menu\",\"baseImage\":\"backgrounds/main_menu.png\",\"hotspots\":[{\"type\":\"hotspot\",\"id\":\"hotspot_gbm6d48h\",\"name\":\"credit\",\"x\":0.10106278217206337,\"y\":0.6509073010523241,\"visual\":{\"kind\":\"image\",\"src\":\"ui/credit.png\",\"width\":364.359208056204,\"height\":364.359126772079},\"hoverShadow\":{\"enabled\":true,\"glow\":{\"enabled\":true,\"color\":\"#DCDAD3\",\"opacity\":0.85,\"offsetX\":0,\"offsetY\":0,\"blur\":10,\"intensity\":1},\"base\":{\"enabled\":true,\"color\":\"#000000\",\"opacity\":0.45,\"offsetX\":0,\"offsetY\":2,\"blur\":6,\"intensity\":1},\"transitionMs\":120,\"hoverScale\":1,\"brightness\":1,\"saturate\":1,\"contrast\":1,\"cursor\":\"pointer\",\"useGlobal\":true},\"actions\":[],\"once\":false,\"visibleByDefault\":true,\"customCss\":\"\",\"motion\":{\"enter\":{\"preset\":\"none\",\"delayMs\":0,\"durationMs\":300,\"customCss\":\"\"},\"exit\":{\"preset\":\"none\",\"delayMs\":0,\"durationMs\":300,\"customCss\":\"\"}},\"label\":{\"text\":\"\",\"mode\":\"hover\",\"useGlobalStyle\":true,\"style\":{\"background\":\"rgba(12, 16, 14, 0.82)\",\"borderRadius\":4,\"color\":\"#F2F4F3\",\"fontSize\":12,\"fontWeight\":400},\"paddingX\":8,\"paddingY\":2,\"maxWidth\":220,\"customCss\":\"\",\"motion\":{\"enter\":{\"preset\":\"none\",\"delayMs\":0,\"durationMs\":300,\"customCss\":\"\"},\"exit\":{\"preset\":\"none\",\"delayMs\":0,\"durationMs\":300,\"customCss\":\"\"}}}}],\"motion\":{\"enter\":{\"preset\":\"fade\",\"delayMs\":0,\"durationMs\":300,\"customCss\":\"\"},\"exit\":{\"preset\":\"none\",\"delayMs\":0,\"durationMs\":300,\"customCss\":\"\"}},\"transitionMode\":\"fade\"}]}",
+      "editor.defaultSceneId": "scene_g2yf3s1m",
+      "scene-interaction.previewCurrentSceneId": "scene_g2yf3s1m",
+      "scene-interaction.previewSceneReturnStackJson": "[]",
+      "editor.designWidth": 1920,
+      "editor.designHeight": 1080,
+      "backpack.backpackScreenJson": "{\"version\":2,\"accent\":\"#64e0d0\",\"overlays\":[{\"id\":\"bag-chrome-backdrop\",\"kind\":\"mask\",\"name\":\"背景遮罩\",\"rect\":{\"x\":0,\"y\":0,\"w\":1920,\"h\":1080},\"zIndex\":0,\"rotation\":0,\"flipH\":false,\"flipV\":false,\"opacity\":1,\"customCss\":\"\",\"role\":\"none\",\"style\":{\"background\":\"#05080C33\",\"opacity\":1,\"color\":\"#f2f5f7\",\"fontSize\":16},\"props\":{\"thickness\":2,\"lineStyle\":\"solid\",\"initialIndex\":0,\"initialOn\":true,\"initialValue\":60,\"showValue\":true,\"maxLength\":0,\"tabGap\":8}},{\"id\":\"bag-chrome-panel\",\"kind\":\"rect\",\"name\":\"主面板\",\"rect\":{\"x\":47,\"y\":40,\"w\":1824,\"h\":1000},\"zIndex\":1,\"rotation\":0,\"flipH\":false,\"flipV\":false,\"opacity\":1,\"customCss\":\"\",\"role\":\"none\",\"style\":{\"background\":\"rgba(14, 18, 24, 0.92)\",\"borderColor\":\"rgba(255, 255, 255, 0.08)\",\"borderWidth\":1,\"borderRadius\":18,\"shadow\":0.35,\"color\":\"#f2f5f7\",\"fontSize\":16},\"props\":{\"thickness\":2,\"lineStyle\":\"solid\",\"initialIndex\":0,\"initialOn\":true,\"initialValue\":60,\"showValue\":true,\"maxLength\":0,\"tabGap\":8}},{\"id\":\"bag-chrome-eyebrow\",\"kind\":\"text\",\"name\":\"眉题\",\"rect\":{\"x\":76,\"y\":58,\"w\":217,\"h\":35},\"zIndex\":4,\"rotation\":0,\"flipH\":false,\"flipV\":false,\"opacity\":1,\"customCss\":\"\",\"role\":\"none\",\"style\":{\"color\":\"#64e0d0\",\"fontSize\":24,\"fontWeight\":700},\"props\":{\"text\":\"INVENTORY\",\"thickness\":2,\"lineStyle\":\"solid\",\"initialIndex\":0,\"initialOn\":true,\"initialValue\":60,\"showValue\":true,\"maxLength\":0,\"tabGap\":8}},{\"id\":\"bag-chrome-title\",\"kind\":\"text\",\"name\":\"标题\",\"rect\":{\"x\":76,\"y\":94,\"w\":244,\"h\":36},\"zIndex\":5,\"rotation\":0,\"flipH\":false,\"flipV\":false,\"opacity\":1,\"customCss\":\"\",\"role\":\"none\",\"style\":{\"color\":\"#f2f5f7\",\"fontSize\":28,\"fontWeight\":700},\"props\":{\"text\":\"道具\",\"thickness\":2,\"lineStyle\":\"solid\",\"initialIndex\":0,\"initialOn\":true,\"initialValue\":60,\"showValue\":true,\"maxLength\":0,\"tabGap\":8}},{\"id\":\"bag-chrome-accent-line\",\"kind\":\"rect\",\"name\":\"标题装饰线\",\"rect\":{\"x\":76,\"y\":146,\"w\":80,\"h\":4},\"zIndex\":6,\"rotation\":0,\"flipH\":false,\"flipV\":false,\"opacity\":1,\"customCss\":\"\",\"role\":\"none\",\"style\":{\"background\":\"#64e0d0\",\"borderWidth\":0,\"borderRadius\":2,\"color\":\"#f2f5f7\",\"fontSize\":16},\"props\":{\"thickness\":2,\"lineStyle\":\"solid\",\"initialIndex\":0,\"initialOn\":true,\"initialValue\":60,\"showValue\":true,\"maxLength\":0,\"tabGap\":8}},{\"id\":\"bag-chrome-mode\",\"kind\":\"button\",\"name\":\"模式切换\",\"rect\":{\"x\":1616,\"y\":64,\"w\":160,\"h\":56},\"zIndex\":7,\"rotation\":0,\"flipH\":false,\"flipV\":false,\"opacity\":1,\"customCss\":\"\",\"role\":\"toggleMode\",\"style\":{\"background\":\"transparent\",\"borderWidth\":0,\"color\":\"rgba(220, 230, 235, 0.82)\",\"fontSize\":24,\"fontWeight\":600,\"label\":\"合成\"},\"props\":{\"text\":\"合成\",\"icon\":\"arrows-rotate\",\"thickness\":2,\"lineStyle\":\"solid\",\"initialIndex\":0,\"initialOn\":true,\"initialValue\":60,\"showValue\":true,\"maxLength\":0,\"tabGap\":8}},{\"id\":\"bag-chrome-close\",\"kind\":\"button\",\"name\":\"关闭按钮\",\"rect\":{\"x\":1787,\"y\":64,\"w\":56,\"h\":56},\"zIndex\":8,\"rotation\":0,\"flipH\":false,\"flipV\":false,\"opacity\":1,\"customCss\":\"\",\"role\":\"closeBag\",\"style\":{\"background\":\"rgba(255, 255, 255, 0.06)\",\"borderColor\":\"rgba(255, 255, 255, 0.12)\",\"borderWidth\":1,\"borderRadius\":10,\"color\":\"#f2f5f7\",\"fontSize\":18,\"fontWeight\":600,\"label\":\"\"},\"props\":{\"text\":\"\",\"icon\":\"xmark\",\"thickness\":2,\"lineStyle\":\"solid\",\"initialIndex\":0,\"initialOn\":true,\"initialValue\":60,\"showValue\":true,\"maxLength\":0,\"tabGap\":8}},{\"id\":\"bag-chrome-craft\",\"kind\":\"button\",\"name\":\"合成按钮\",\"rect\":{\"x\":1240,\"y\":919,\"w\":580,\"h\":70},\"zIndex\":9,\"rotation\":0,\"flipH\":false,\"flipV\":false,\"opacity\":1,\"customCss\":\"\",\"role\":\"craft\",\"style\":{\"background\":\"#64e0d033\",\"borderColor\":\"#64e0d0\",\"borderWidth\":1,\"borderRadius\":10,\"color\":\"#f2f5f7\",\"fontSize\":23,\"fontWeight\":650,\"label\":\"合成\"},\"props\":{\"text\":\"合成\",\"icon\":\"flask\",\"thickness\":2,\"lineStyle\":\"solid\",\"initialIndex\":0,\"initialOn\":true,\"initialValue\":60,\"showValue\":true,\"maxLength\":0,\"tabGap\":8}}],\"layerOrder\":[\"overlay:bag-chrome-backdrop\",\"overlay:bag-chrome-panel\",\"itemGrid\",\"detailPanel\",\"overlay:bag-chrome-eyebrow\",\"overlay:bag-chrome-title\",\"overlay:bag-chrome-accent-line\",\"overlay:bag-chrome-mode\",\"overlay:bag-chrome-close\",\"overlay:bag-chrome-craft\"],\"nodes\":{\"backdrop\":{\"style\":{\"background\":\"#05080c\",\"opacity\":1}},\"panelChrome\":{\"rect\":{\"x\":48,\"y\":40,\"w\":1824,\"h\":1000},\"style\":{\"background\":\"rgba(14, 18, 24, 0.92)\",\"borderColor\":\"rgba(255, 255, 255, 0.08)\",\"borderWidth\":1,\"borderRadius\":18,\"shadow\":0.35}},\"titleBlock\":{\"rect\":{\"x\":76,\"y\":58,\"w\":1708,\"h\":100},\"eyebrow\":{\"color\":\"#64e0d0\",\"fontSize\":24,\"fontWeight\":700,\"label\":\"INVENTORY\"},\"title\":{\"color\":\"#f2f5f7\",\"fontSize\":28,\"fontWeight\":700,\"label\":\"道具\"},\"modeLink\":{\"color\":\"rgba(220, 230, 235, 0.82)\",\"fontSize\":24,\"fontWeight\":600,\"label\":\"合成\"}},\"closeButton\":{\"rect\":{\"x\":1800,\"y\":62,\"w\":44,\"h\":44},\"style\":{\"background\":\"rgba(255, 255, 255, 0.06)\",\"borderColor\":\"rgba(255, 255, 255, 0.12)\",\"borderWidth\":1,\"borderRadius\":10,\"color\":\"#f2f5f7\",\"fontSize\":18,\"fontWeight\":600,\"label\":\"×\"}},\"itemGrid\":{\"rect\":{\"x\":76,\"y\":168,\"w\":1116,\"h\":844},\"cellMin\":100,\"style\":{\"background\":\"rgba(10, 14, 20, 0.55)\",\"borderColor\":\"rgba(255, 255, 255, 0.08)\",\"borderWidth\":1,\"borderRadius\":0},\"cellStyle\":{\"background\":\"rgba(20, 28, 36, 0.9)\",\"borderColor\":\"rgba(255, 255, 255, 0.08)\",\"borderWidth\":1,\"borderRadius\":12},\"selectedStyle\":{\"background\":\"#64e0d022\",\"borderColor\":\"#64e0d0\",\"borderWidth\":1,\"borderRadius\":12},\"cellLabelStyle\":{\"color\":\"#f2f5f7\",\"fontSize\":18,\"fontWeight\":650},\"iconMaxSize\":48,\"emptyStyle\":{\"color\":\"rgba(200, 210, 220, 0.55)\",\"fontSize\":23,\"fontWeight\":400,\"label\":\"背包是空的\"},\"emptyCraftStyle\":{\"color\":\"rgba(200, 210, 220, 0.55)\",\"fontSize\":23,\"fontWeight\":400,\"label\":\"暂无配方\"}},\"detailPanel\":{\"rect\":{\"x\":1216,\"y\":168,\"w\":628,\"h\":844},\"heroHeight\":280,\"padding\":24,\"style\":{\"background\":\"transparent\",\"borderColor\":\"rgba(255, 255, 255, 0.08)\",\"borderWidth\":0,\"borderRadius\":0},\"heroStyle\":{\"background\":\"linear-gradient(145deg, #64e0d033 0%, #0d1a28 55%, #0a1220 100%)\",\"borderColor\":\"rgba(255, 255, 255, 0.08)\",\"borderWidth\":1,\"borderRadius\":14},\"titleStyle\":{\"color\":\"#f2f5f7\",\"fontSize\":28,\"fontWeight\":750},\"metaStyle\":{\"color\":\"#64e0d0\",\"fontSize\":20,\"fontWeight\":600},\"descriptionStyle\":{\"color\":\"rgba(220, 230, 235, 0.82)\",\"fontSize\":23,\"fontWeight\":400},\"emptyStyle\":{\"color\":\"rgba(200, 210, 220, 0.55)\",\"fontSize\":23,\"fontWeight\":400,\"label\":\"选择物品以查看详情\"},\"emptyCraftStyle\":{\"color\":\"rgba(200, 210, 220, 0.55)\",\"fontSize\":23,\"fontWeight\":400,\"label\":\"选择配方以查看详情\"},\"ingredientsLabelStyle\":{\"color\":\"rgba(220, 230, 235, 0.82)\",\"fontSize\":26,\"fontWeight\":600,\"label\":\"原料\"},\"ingredientsStyle\":{\"color\":\"rgba(200, 210, 220, 0.55)\",\"fontSize\":23,\"fontWeight\":400}},\"craftButton\":{\"offsetY\":0,\"w\":580,\"h\":70,\"style\":{\"background\":\"#64e0d033\",\"borderColor\":\"#64e0d0\",\"borderWidth\":1,\"borderRadius\":10,\"color\":\"#f2f5f7\",\"fontSize\":23,\"fontWeight\":650,\"label\":\"合成\"}}}}",
+      "backpack-hud.inventoryHudJson": "{\"version\":2,\"accent\":\"#64e0d0\",\"customCss\":\"\",\"overlays\":[{\"id\":\"hud-chrome-open-bag\",\"kind\":\"button\",\"name\":\"打开背包\",\"rect\":{\"x\":38,\"y\":776,\"w\":64,\"h\":64},\"zIndex\":1,\"rotation\":0,\"flipH\":false,\"flipV\":false,\"opacity\":1,\"customCss\":\"\",\"role\":\"openBag\",\"style\":{\"background\":\"#64e0d022\",\"borderColor\":\"#64e0d0\",\"borderWidth\":1,\"borderRadius\":8,\"color\":\"#F2F2F4\",\"fontSize\":24,\"fontWeight\":600,\"label\":\"打开背包\"},\"props\":{\"text\":\"\",\"icon\":\"bag-shopping\",\"thickness\":2,\"lineStyle\":\"solid\",\"initialIndex\":0,\"initialOn\":true,\"initialValue\":60,\"showValue\":true,\"maxLength\":0,\"tabGap\":8}}],\"layerOrder\":[\"quickbarRoot\",\"overlay:hud-chrome-open-bag\"],\"nodes\":{\"quickbarRoot\":{\"rect\":{\"x\":37,\"y\":198},\"direction\":\"column\",\"slotSize\":64,\"gap\":8,\"slotStyle\":{\"background\":\"#1F1F26\",\"borderColor\":\"#3C3C48\",\"borderWidth\":1,\"borderRadius\":8,\"shadow\":0.35},\"badgeStyle\":{\"color\":\"#F2F2F4\",\"fontSize\":11,\"fontWeight\":700}},\"openBagButton\":{\"layout\":\"absolute\",\"style\":{\"background\":\"#64e0d022\",\"borderColor\":\"#64e0d0\",\"borderWidth\":1,\"borderRadius\":8,\"color\":\"#F2F2F4\",\"fontSize\":24,\"fontWeight\":600,\"label\":\"打开背包\"},\"rect\":{\"x\":38,\"y\":776,\"w\":64,\"h\":64}}}}",
+      "editor.sceneUiJson": "{\"version\":1,\"itemToast\":{\"version\":1,\"placement\":\"above\",\"offsetX\":0,\"offsetY\":0,\"gap\":48,\"style\":{\"background\":\"rgba(10, 14, 12, 0.88)\",\"borderRadius\":8,\"shadow\":1,\"color\":\"#F5F7F6\",\"fontSize\":30,\"fontWeight\":600}},\"hotspotHover\":{\"enabled\":true,\"glow\":{\"enabled\":true,\"color\":\"#DCDAD3\",\"opacity\":0.85,\"offsetX\":0,\"offsetY\":0,\"blur\":10,\"intensity\":1},\"base\":{\"enabled\":true,\"color\":\"#000000\",\"opacity\":0.45,\"offsetX\":0,\"offsetY\":2,\"blur\":6,\"intensity\":1},\"transitionMs\":120,\"hoverScale\":1,\"brightness\":1,\"saturate\":1,\"contrast\":1,\"cursor\":\"pointer\"},\"hotspotLabel\":{\"style\":{\"background\":\"rgba(12, 16, 14, 0.82)\",\"borderRadius\":4,\"color\":\"#F2F4F3\",\"fontSize\":12,\"fontWeight\":400},\"paddingX\":8,\"paddingY\":2,\"maxWidth\":220},\"sceneReturn\":{\"enabled\":true,\"rect\":{\"x\":24,\"y\":24,\"w\":120,\"h\":48},\"label\":\"返回\",\"style\":{\"background\":\"rgba(0,0,0,0.55)\",\"borderColor\":\"rgba(255,255,255,0.35)\",\"borderWidth\":1,\"borderRadius\":8,\"color\":\"#ffffff\",\"fontSize\":16,\"fontWeight\":600,\"label\":\"返回\"}}}"
+    }
+  },
+  "dataBindings": {},
+  "dynamicVisualAssets": []
+}

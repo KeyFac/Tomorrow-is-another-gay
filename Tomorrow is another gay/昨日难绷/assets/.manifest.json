@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "entries": {
+    "bc0127c479ee69e2c1b147f3fe80f3b5": {
+      "path": "backgrounds/black.PNG",
+      "size": 534,
+      "updatedAt": 1781106066961.266
+    },
+    "1ab84cbbed0a7a0631ea363e4d9ee5e5": {
+      "path": "backgrounds/main_menu.png",
+      "size": 4407273,
+      "updatedAt": 1786543903364.545
+    },
+    "a144c5b166ce2e72b457067e260d1685": {
+      "path": "ui/button.png",
+      "size": 17477,
+      "updatedAt": 1786543581358.756
+    },
+    "a24fec779852c5696761559570c29297": {
+      "path": "ui/credit.png",
+      "size": 33495,
+      "updatedAt": 1786544207965.246
+    },
+    "58149a087c42f1d84896046c8685ed18": {
+      "path": "ui/credit_button.png",
+      "size": 25769,
+      "updatedAt": 1786543804150.1367
+    }
+  }
+}

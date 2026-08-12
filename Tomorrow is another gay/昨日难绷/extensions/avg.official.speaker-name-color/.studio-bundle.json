@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "avg.official.speaker-name-color",
+  "version": "1.1.0",
+  "origin": "market",
+  "sourceId": "fs-v1:759c446bf7f1cbd57f9e8a981d4abeb68a1e0d4c3fa15729729d105e765cf587",
+  "syncedAt": "2026-08-12T13:00:49.248Z",
+  "sourceFingerprint": "stat-v1:ce942c8495c29340c7f5cdd65ef04bafa23e3f292ea8f26ad170721a750644b9"
+}

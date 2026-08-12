@@ -1,0 +1,64 @@
+{
+  "id": "d38976e1-7d4f-4fc2-a5b6-f63d3cdea291",
+  "name": "开始",
+  "fragments": [
+    {
+      "id": "43941326-a18a-4ccb-9654-6d60b427d3b1",
+      "name": "main",
+      "blocks": [
+        {
+          "id": "d4ddce9b-e9f0-4ac2-be91-72439e9e5e5e",
+          "type": "scene",
+          "props": {
+            "disabled": false,
+            "sceneId": "bcc5564f-a6f6-45e2-be30-f45dff07f0e8",
+            "sceneName": "main menu",
+            "uri": "",
+            "autoAddToGallery": "true",
+            "galleryMethodTarget": "avg.internal.default-shell/add-to-gallery",
+            "transitionMode": "fade-to-black",
+            "transitionDuration": "500",
+            "transitionDirection": "",
+            "transitionStrips": "12",
+            "transitionRuleUri": "",
+            "transitionCenterX": "50",
+            "transitionCenterY": "50",
+            "transitionSoftness": "",
+            "transitionZoomScale": "1.14",
+            "transitionBlurStrength": "16",
+            "transitionMosaicSize": "52",
+            "transitionGlitchStrength": "100",
+            "transitionGlitchColorShift": "4.5",
+            "transitionGlitchScanlines": "17",
+            "transitionPagePerspective": "50",
+            "transitionPageShadow": "38",
+            "waitForComplete": "false",
+            "resetCamera": "true",
+            "displayType": "cover",
+            "position": "(center,center)",
+            "anchor": "center",
+            "size": ""
+          }
+        },
+        {
+          "id": "e8a83751-ffc0-4e54-a651-e08bdd18f6ba",
+          "type": "callExtensionFunction",
+          "props": {
+            "disabled": false,
+            "target": "ink.zenly.ext-27b96b/open-scene",
+            "paramsJson": "{\"sceneIdOrName\":{\"kind\":\"lit\",\"value\":\"main menu\"}}"
+          }
+        },
+        {
+          "id": "2c6f4b3e-f404-46c0-b53d-da06518f82a4",
+          "type": "callExtensionFunction",
+          "props": {
+            "disabled": false,
+            "target": "ink.zenly.ext-27b96b/close-backpack-hud",
+            "paramsJson": "{}"
+          }
+        }
+      ]
+    }
+  ]
+}

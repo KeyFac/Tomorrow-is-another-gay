@@ -1,0 +1,10 @@
+{
+  "id": "avg.official.fragment-loop",
+  "name": "片段循环",
+  "author": "愤怒的泡面",
+  "version": "1.0.0",
+  "entry": "dist/index.js",
+  "hasProgram": false,
+  "sdkVersion": ">=1.9.0",
+  "description": "重复执行指定片段，并根据控制变量决定继续循环或返回主线。"
+}

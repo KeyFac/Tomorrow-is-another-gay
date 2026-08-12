@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "variables": [
+    {
+      "id": "c19852ca-1bc7-458e-84e8-d3361ea3a447",
+      "name": "isStarted",
+      "type": "bool",
+      "defaultValue": false,
+      "kind": "project",
+      "createdAt": 1786541352087,
+      "persistence": "slot"
+    }
+  ]
+}

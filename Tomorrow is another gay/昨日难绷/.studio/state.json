@@ -1,0 +1,21 @@
+{
+  "activeChapterId": "ch-1786543019332-3",
+  "activeFragmentId": "frag-1786543019332-4",
+  "openFragmentIds": [
+    "43941326-a18a-4ccb-9654-6d60b427d3b1",
+    "frag-1786467594908-3",
+    "frag-1786543019332-4"
+  ],
+  "cursorBlockIndex": 0,
+  "cursorBlockIndexByFragment": {
+    "43941326-a18a-4ccb-9654-6d60b427d3b1": 2,
+    "frag-1786467594908-3": 1,
+    "frag-1786543019332-4": 0
+  },
+  "expandedChapterIds": [
+    "ch-1786467594908-2",
+    "ch-1786543019332-3"
+  ],
+  "expandedChapterFolderIds": [],
+  "storyTreeViewMode": "basic"
+}
