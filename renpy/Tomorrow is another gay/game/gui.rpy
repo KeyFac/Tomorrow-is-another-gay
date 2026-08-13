@@ -65,7 +65,7 @@ define gui.name_text_font = "SourceHanSansSC-Normal.otf"
 define gui.interface_text_font = "SourceHanSansSC-Normal.otf"
 
 ## 普通对话文本的大小。
-define gui.text_size = 33
+define gui.text_size = 40
 
 ## 角色名称的大小。
 define gui.name_text_size = 45
@@ -405,7 +405,7 @@ init python:
     def small():
 
         ## 字体大小。
-        gui.text_size = 45
+        gui.text_size =45
         gui.name_text_size = 54
         gui.notify_text_size = 38
         gui.interface_text_size = 45

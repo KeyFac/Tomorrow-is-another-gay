@@ -4,14 +4,14 @@
     image black = "#000000"
     image white = "#ffffff"
     
-    image sp k = "sprites/keyi.png"
-    image sp l = "sprites/ljz.png"
-    image sp q = "sprites/sy.png"
-    image sp w = "sprites/wj.png"
-    image sp y = "sprites/yx.png"
-    image sp h = "sprites/xh.png"
-    image sp x = "sprites/ljx.png"
-    image sp c = "sprites/yc.png"
+    image sp_k = "sprites/keyi.png"
+    image sp_l = "sprites/ljz.png"
+    image sp_q = "sprites/sy.png"
+    image sp_w = "sprites/wj.png"
+    image sp_y = "sprites/yx.png"
+    image sp_h = "sprites/xh.png"
+    image sp_x = "sprites/ljx.png"
+    image sp_c = "sprites/yc.png"
 
     # SPRITE POSITIONS
     $ right = Position(xpos=0.75, xanchor='center')
@@ -183,16 +183,18 @@
     define h = Character("邢欢", color="#ffc8ff")
     define x = Character("李诀行", color="#ceffc8")
     define c = Character("闫迟", color="#f3f716")
+    define mys_k = Character("???", color="#35ca07")
+    define mys_l = Character("???", color="#f75e5e")
+    define mys_q = Character("???", color="#ffc8c8")
+    define mys_w = Character("???", color="#6464f1")
+    define mys_y = Character("???", color="#c8efff")
+    define mys_h = Character("???", color="#ffc8ff")
+    define mys_x = Character("???", color="#ceffc8")
+    define mys_c = Character("???", color="#f3f716")
+
+    define audio.scosun = "audio/mus/Scorching Sun.ogg"
+    define audio.circ = "audio/mus/Circulation(loop).ogg"
 
 # 游戏在此开始。
-
 label start:
-
-    scene black
-
-    show sp k at left
-
-
-    "旁白"
-
-    return
+    jump chap1
